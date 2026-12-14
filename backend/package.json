@@ -1,0 +1,17 @@
+{
+  "name": "vastustore-backend",
+  "version": "1.0.0",
+  "description": "Express.js (Node.js) + Firebase backend server for VastuStore E-Commerce",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.1.0",
+    "nodemailer": "^6.9.13"
+  }
+}

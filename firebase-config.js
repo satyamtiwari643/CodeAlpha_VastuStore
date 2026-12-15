@@ -18,7 +18,7 @@ const emailjsConfig = {
 };
 
 // 3. Optional: If you deploy backend/server.js on Render, paste its live URL here (e.g. "https://vastustore-api.onrender.com").
-const EXPRESS_API_URL = "";
+const EXPRESS_API_URL = "https://codealpha-vastustore.onrender.com/";
 
 let auth = null;
 let db = null;
